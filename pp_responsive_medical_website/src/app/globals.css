@@ -892,7 +892,7 @@ img {
 /* For small devices */
 @media screen and (max-width: 360px) {
   .container {
-    margin-inline: 1rem;
+    padding-inline: 1rem;
   }
   .section__title {
     font-size: 1.5rem;

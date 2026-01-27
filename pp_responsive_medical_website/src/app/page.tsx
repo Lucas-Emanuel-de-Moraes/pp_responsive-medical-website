@@ -35,7 +35,7 @@ export default function Home() {
 
     window.addEventListener("scroll", handleScroll);
     window.addEventListener("scroll", handleScrollUp);
-    window.addEventListener("scroll", scrollActive)
+    window.addEventListener("scroll", scrollActive);
     return () => {
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("scroll", handleScrollUp);
